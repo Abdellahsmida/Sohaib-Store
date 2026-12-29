@@ -116,12 +116,16 @@ img {
   width: 250px;
   background-color: rgba(255, 255, 255, 0.325);
   position: fixed;
-  top: 14%;
+  top: 13.2%;
   right: 0%;
-  gap: 15px;
   display: none;
   border-bottom-left-radius: 15px;
   border-bottom-right-radius: 15px;
+  z-index: 99;
+}
+
+.header .side-menu .nav-links , .header .side-menu .user-tools {
+  backdrop-filter: blur(10px);
 }
 
 .header .side-menu .nav-links {
@@ -209,7 +213,7 @@ img {
 
   .header .side-menu {
     width: calc(100% - 40px);
-    top: 15.7%;
+    top: 15%;
     left: 20px;
     right: 20px;
   }
@@ -249,7 +253,7 @@ img {
 .landing .landing-text {
   position: absolute;
   top: 33%;
-  left: 12%;
+  left: 9%;
 }
 
 .landing .landing-text-paragraph.big {
@@ -258,7 +262,7 @@ img {
 
 .landing .landing-text .landing-text-title {
   color: white;
-  font-size : clamp(4.5rem , 2.8vw  + 63.04px , 6.5rem);
+  font-size : 6.5rem;
   font-weight: 100;
 }
 
@@ -268,7 +272,7 @@ img {
 
 .landing .landing-text .landing-text-paragraph {
   color: var(--words-color);
-  font-size: clamp(1.08rem ,0.6vw + 15.36px , 1.5rem);
+  font-size: 1.5rem;
   font-weight: 550;
 }
 
@@ -303,4 +307,82 @@ img {
     left: 5%;
   }
 }
+
+@media(max-width: 1170px) {
+  .landing .landing-text .landing-text-title {
+    font-size: 5.5rem;
+  }
+  .landing .landing-text .landing-text-paragraph {
+    font-size : 1.3rem;
+  }
+}
+
+@media(max-width: 1070px) {
+  .landing .landing-text .landing-text-title {
+    font-size: 4.5rem;
+  }
+  .landing .landing-text .landing-text-paragraph {
+    font-size : 1.1rem;
+  }
+}
+
+@media(max-width: 990px) {
+  .landing .landing-text .landing-text-title {
+    font-size: 4rem;
+  }
+  .landing .landing-text .landing-text-paragraph {
+    font-size : 1rem;
+  }
+  .landing .landing-text .landing-text-button {
+    padding: 17px 40px;
+  }
+}
+
+@media(max-width : 940px) {
+  .landing .landing-img {
+    right: 1.5%;
+  }
+
+  .landing .landing-text {
+    left: 3%;
+  }
+}
+@media(max-width:900px) {
+  .landing .landing-img , .landing .landing-text {
+    position:static;
+  }
+  .landing {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    padding: 70px 0px 0px;
+  }
+  .landing .landing-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+  }
+  .landing .landing-img {
+    padding: 0px 10px;
+  }
+  .landing .landing-text-paragraph.big{
+    margin-bottom: 0px;
+  }
+  .landing .landing-text .landing-text-paragraph {
+    font-size : clamp(1.1rem , 1.1vw + 14.08px , 1.5rem);
+    text-align: center;
+  }
+  .landing .landing-text .landing-text-title {
+    font-size: clamp(3rem , 5.5vw + 30.4px , 5rem);
+  }
+  .landing .landing-text .landing-text-button {
+    padding: 20px 50px;
+  }
+}
 /* end of landing section*/
+/* start of sub-landing section*/
+
+/* end of sub-landing section*/
