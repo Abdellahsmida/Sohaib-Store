@@ -240,6 +240,24 @@ img {
 
 /* end of header section */
 
+/* start of scroll up button */
+.scroll-up {
+  position: fixed;
+  bottom: 5%;
+  left: 50%;
+  transform: translate(-50%);
+  z-index: 999;
+  font-size: 1.4rem;
+  color: black;
+  background-color: white;
+  border-radius: 50%;
+  padding: 5px;
+  opacity: 0;
+  transition: opacity .3s ease-in;
+  cursor: pointer;
+}
+/* end of scroll up button */
+
 /* start of landing section*/
 .landing {
   height: 98vh;
@@ -410,6 +428,14 @@ img {
 .third-gadget,
 .second-gadget {
   flex: 1;
+}
+
+.big-screen {
+  display: block;
+}
+
+.small-screen {
+  display: none;
 }
 
 .right-part-text {
@@ -597,8 +623,9 @@ img {
     flex-direction: row-reverse;
   }
 
-  .second-gadget-text {
-    margin-left: 70px;
+  .second-gadget-text,
+  .right-part-text {
+    margin-left: 40px;
   }
 
   .second-gadget-img {
@@ -624,11 +651,73 @@ img {
     justify-content: center;
     align-items: center;
     text-align: center;
-    margin-right: 70px;
+    margin-right: 20px;
   }
 }
 
-@media(max-width: 750px) {
+@media (max-width: 700px) {
+  .first-gadget,
+  .second-gadget,
+  .third-gadget {
+    height: auto !important;
+  }
+  .big-screen {
+    display: none;
+  }
 
+  .small-screen {
+    display: block;
+  }
+
+  .right-part,
+  .first-gadget,
+  .second-gadget,
+  .third-gadget {
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .right-part-text,
+  .first-gadget-text,
+  .second-gadget-text,
+  .third-gadget-text {
+    margin-left: 0;
+    margin-right: 0 !important;
+  }
+
+  .right-part-text,
+  .second-gadget-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .right-part,
+  .second-gadget,
+  .third-gadget {
+    flex-direction: column !important;
+  }
+
+  .first-gadget {
+    flex-direction: column-reverse !important;
+  }
+}
+
+@media (max-width: 400px) {
+  .right-part-text h1 {
+    font-size: 3rem !important;
+  }
+
+  .first-gadget-text h1 {
+    font-size: 2.5rem;
+  }
 }
 /* end of sub-landing section*/
+
+/* start of categories section */
+
+/* end of categories section */

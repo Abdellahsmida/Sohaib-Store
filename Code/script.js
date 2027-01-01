@@ -19,3 +19,25 @@ sideMenuOpenButton.addEventListener("click", function () {
   });
 });
 // end of header section
+
+// start scroll up button
+let scrollBtn = document.querySelector(".scroll-up");
+scrollBtn.style.opacity = 0;
+scrollBtn.addEventListener("click" ,function(){
+  window.scrollTo({
+    top: 0 ,
+    behavior :"smooth"
+  })
+})
+window.addEventListener("scroll" , function() {
+  if(window.scrollY > 500) {
+    scrollBtn.style.opacity = 1;
+  }else {
+    scrollBtn.style.opacity = 0;
+  }
+})
+// end scroll up button
+
+// start of categories section
+
+// end of categories section 
